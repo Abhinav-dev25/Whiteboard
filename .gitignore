@@ -1,0 +1,32 @@
+# Python virtual environments
+.venv/
+venv/
+backend/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node / React
+node_modules/
+build/
+dist/
+
+# Logs / temp files
+*.log
+*.tmp
+
+# Large binaries / models
+*.dll
+*.pyd
+*.pt
+*.pth
+*.h5
+
+# IDE configs
+.vscode/
+.idea/
+
+# Environment
+.env

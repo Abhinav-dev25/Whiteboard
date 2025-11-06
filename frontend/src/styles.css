@@ -1,0 +1,31 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#10b981;
+  --muted:#94a3b8;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, Arial, sans-serif;
+  background:linear-gradient(180deg,#071029,#0b1220);
+  color:var(--white);
+  height:100vh;
+}
+.app{display:flex;flex-direction:column;height:100vh}
+.app-header{padding:12px 20px;font-size:20px;background:#071225}
+.app-main{display:flex;flex:1;padding:12px;gap:12px}
+.canvas-area{flex:1;background:#ffffff;border-radius:8px;padding:8px;color:#000;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.sidebar{width:360px;display:flex;flex-direction:column;gap:8px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;padding:8px;background:#0b1220;border-radius:8px}
+.slide-thumbs{background:#071225;padding:8px;border-radius:8px;overflow:auto;max-height:360px}
+.btn{background:var(--accent);border:none;padding:8px 10px;border-radius:6px;color:#012;cursor:pointer}
+.small{padding:6px 8px;font-size:13px}
+.preview{background:#071225;padding:10px;border-radius:8px}
+.spin{display:inline-block;border:3px solid rgba(255,255,255,0.1);border-top:3px solid var(--accent);border-radius:50%;width:18px;height:18px;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.controls-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.input-inline{background:#fff;border-radius:6px;padding:6px}
+.canvas-wrapper{display:flex;justify-content:center;align-items:center;padding:8px}
+.stage-container{background:#fff;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.2)}
